@@ -76,7 +76,7 @@ End-to-end regression on the Ames Housing dataset.
 ---
 
 ## 🤝 Connect With Me
-- **LinkedIn:** [Ajith S](PASTE-YOUR-LINKEDIN-URL-HERE)
+- **LinkedIn:** [Ajith S](www.linkedin.com/in/ajayforge)
 - **GitHub:** [@ajayforge](https://github.com/ajayforge)
 
 ⭐ Thanks for visiting my profile!
