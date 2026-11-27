@@ -1,110 +1,82 @@
 # Hi, I'm Ajith S 👋
 
-### Data Science Intern @ Rubixe | Machine Learning & AI Engineer
+### AI/ML Engineer | Generative AI | Machine Learning
 
-I'm an Electronics & Communication Engineering graduate and Data Science Intern
-focused on building practical machine learning solutions using Python and SQL.
-
-I enjoy working with real-world datasets, understanding patterns through data,
-building predictive models, and evaluating them with meaningful metrics.
+I'm an Electronics & Communication Engineering graduate building practical AI and machine learning projects with Python. I enjoy working with real-world datasets, evaluating models honestly (leakage checks, proper test sets) and turning notebooks into working applications.
 
 ---
 
 ## 🚀 What I Work With
 
-- **Programming:** Python, SQL
-- **Data Analysis:** Pandas, NumPy, Statistics, EDA
-- **Machine Learning:** Scikit-learn, Regression, Classification
-- **Modeling:** Feature Engineering, Model Selection, Hyperparameter Tuning,
-  Cross-Validation, Model Evaluation
-- **Visualization:** Matplotlib, Seaborn, Power BI, Tableau
+- **Languages:** Python, SQL
+- **Machine Learning:** Scikit-learn, Regression, Classification, Time Series, Model Evaluation, Hyperparameter Tuning
+- **Deep Learning:** TensorFlow/Keras, PyTorch, CNNs, Transfer Learning (MobileNetV2)
+- **Generative AI:** RAG, LangChain, ChromaDB, Hugging Face Sentence Transformers, Groq LLM, RAGAS, Streamlit
+- **Data Analysis:** Pandas, NumPy, Statistics, EDA, Matplotlib, Seaborn, Power BI, Tableau
 - **Databases:** MySQL, MongoDB
-- **Tools:** Git, GitHub, Jupyter Notebook
+- **Tools:** Git, GitHub, Jupyter Notebook, Google Colab
 
 ---
 
 ## 📌 Featured Projects
 
-### 🏠 House Price Prediction
-End-to-end regression project using the Ames Housing dataset.
+### 🤖 RAG Chatbot over Research Papers
+Document-grounded Q&A chatbot with source and page citations.
+- Hybrid retrieval (vector + BM25 with reciprocal rank fusion), ChromaDB, Groq LLM
+- RAGAS evaluation: faithfulness 0.883, answer relevancy 0.813; retrieval hit rate 0.90
+- Correctly refused all 4 out-of-scope questions; Streamlit app included
 
-- 1,460 records and 81 features
-- Compared 5 regression models
-- Hyperparameter tuning with GridSearchCV
-- **Test R²: 0.938**
-- **RMSE: 18,488.50**
+[View Project](https://github.com/ajayforge/rag-chatbot-datamites-project5)
 
-🔗 [View Project](https://github.com/ajayforge/house-price-prediction)
+### 🫁 Pneumonia Chest X-ray Classification
+Deep learning classifier for Normal vs Pneumonia X-rays.
+- Baseline CNN vs MobileNetV2 transfer learning, class weights for imbalance
+- Unseen test set: Recall 0.98, ROC-AUC 0.956
+- Honest limitations documented (screening aid only, false alarms on Normal images)
 
----
+[View Project](https://github.com/ajayforge/pneumonia-xray-classification)
 
-### ❤️ Heart Disease Prediction
-Binary classification project for predicting heart disease.
+### 🤟 Indian Sign Language Recognition
+24-class sign image classifier using MobileNetV2 (PyTorch).
+- Found that near-duplicate video frames would leak into a random split, so used a leakage-aware split
+- Test accuracy 97.8%, macro F1 0.965; weak class analysed (V vs U/L/W)
 
-- 180 patient records
-- Compared 6 classification models
-- 5-fold cross-validation
-- Hyperparameter tuning with GridSearchCV
-- **Test ROC-AUC: 0.934**
+[View Project](https://github.com/ajayforge/indian-sign-language-recognition)
 
-🔗 [View Project](https://github.com/ajayforge/heart-disease-prediction)
+### 🌧️ Rainfall Time Series Forecasting
+12-month forecast of monthly rainfall and highest daily rainfall (Singapore, 1982-2020).
+- Seasonal naive, monthly average, Holt-Winters and SARIMA with 8-year rolling-origin validation
+- Showed that a simple seasonal average beats SARIMA for monthly totals
 
----
+[View Project](https://github.com/ajayforge/rainfall-forecasting)
 
 ### 📡 Telecom Customer Churn Prediction
-Classification project focused on customer churn prediction.
+Classification project for customer churn.
+- Compared 4 models, applied threshold tuning, generated churn probability and risk scores
 
-- Compared 4 classification models
-- Applied threshold tuning
-- Generated churn probability and risk scores
-- Identified limited predictive signal in the available dataset
-- Recommended additional business features for future improvement
+[View Project](https://github.com/ajayforge/churn-prediction-telecom)
 
-🔗 [View Project](https://github.com/ajayforge/churn-prediction-telecom)
+### 🏠 House Price Prediction
+End-to-end regression on the Ames Housing dataset.
+- 1,460 records, 81 features, 5 models compared, GridSearchCV tuning
+- Test R²: 0.938, RMSE: 18,488.50
 
----
+[View Project](https://github.com/ajayforge/house-price-prediction)
 
-### 🚲 Bike Rental Prediction
-Regression project for predicting daily bike rental demand.
-
-- Data preprocessing and EDA
-- Compared multiple regression algorithms
-- Built an end-to-end ML workflow
-
-🔗 [View Project](https://github.com/ajayforge/bike-rental-prediction)
+*More: [Heart Disease Prediction](https://github.com/ajayforge/heart-disease-prediction) · [Bike Rental Prediction](https://github.com/ajayforge/bike-rental-prediction) · [Rice Leaf Disease Detection](https://github.com/ajayforge/riceleaf-disease-detection)*
 
 ---
 
-### 🌾 Rice Leaf Disease Detection
-Image classification project for detecting rice leaf diseases.
-
-- Classical ML image-feature pipeline
-- HOG, GLCM and color histogram features
-- PCA-based dimensionality reduction
-- CNN built using TensorFlow/Keras
-- Compared classical ML and CNN approaches
-
-🔗 [View Project](https://github.com/ajayforge/riceleaf-disease-detection)
-
----
-
-## 📊 Current Focus
-
-- Machine Learning
-- Data Science
-- Statistical Analysis
-- Model Evaluation
-- SQL
-- Deep Learning
+## 🎯 Currently Exploring
+- Generative AI and RAG systems
+- Deep Learning for computer vision
+- Agentic AI
 - Building production-oriented ML projects
 
 ---
 
 ## 🤝 Connect With Me
-
-- **LinkedIn:** [Ajith S](https://www.linkedin.com/in/ajithforge)
+- **LinkedIn:** [Ajith S](PASTE-YOUR-LINKEDIN-URL-HERE)
 - **GitHub:** [@ajayforge](https://github.com/ajayforge)
-
----
 
 ⭐ Thanks for visiting my profile!
