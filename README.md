@@ -12,6 +12,7 @@ I'm an Electronics & Communication Engineering graduate building practical AI an
 - **Machine Learning:** Scikit-learn, Regression, Classification, Time Series, Model Evaluation, Hyperparameter Tuning
 - **Deep Learning:** TensorFlow/Keras, PyTorch, CNNs, Transfer Learning (MobileNetV2)
 - **Generative AI:** RAG, LangChain, ChromaDB, Hugging Face Sentence Transformers, Groq LLM, RAGAS, Streamlit
+- **Backend & Deployment:** FastAPI, Streamlit Community Cloud, GitHub Codespaces
 - **Data Analysis:** Pandas, NumPy, Statistics, EDA, Matplotlib, Seaborn, Power BI, Tableau
 - **Databases:** MySQL, MongoDB
 - **Tools:** Git, GitHub, Jupyter Notebook, Google Colab
@@ -19,6 +20,15 @@ I'm an Electronics & Communication Engineering graduate building practical AI an
 ---
 
 ## 📌 Featured Projects
+
+### 🧠 Production RAG Assistant (Live Demo)
+Document Q&A assistant with cited answers, built end-to-end as an API plus a web app.
+- Hybrid retrieval (vector + keyword), optional bge-reranker-base, Groq LLM with source citations
+- FastAPI backend (`/ask`, `/upload`, `/health`) and Streamlit UI
+- Retrieval evaluation on 18 questions: hybrid retrieval performed best, reranker did not help, chunk size 800 chosen
+- Deployed on Streamlit Community Cloud
+
+[🔴 Live Demo](https://rag-assistant-q3dx7kpzgrp99uph5tjvwk.streamlit.app) · [View Code](https://github.com/ajayforge/rag-assistant)
 
 ### 🤖 RAG Chatbot over Research Papers
 Document-grounded Q&A chatbot with source and page citations.
@@ -68,10 +78,10 @@ End-to-end regression on the Ames Housing dataset.
 ---
 
 ## 🎯 Currently Exploring
-- Generative AI and RAG systems
+- AI agents (next project)
+- Production-oriented GenAI and RAG systems
 - Deep Learning for computer vision
 - Agentic AI
-- Building production-oriented ML projects
 
 ---
 
