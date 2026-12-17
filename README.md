@@ -21,12 +21,16 @@ I'm an Electronics & Communication Engineering graduate building practical AI an
 
 ## 📌 Featured Projects
 
-### 🧠 Production RAG Assistant (Live Demo)
-Document Q&A assistant with cited answers, built end-to-end as an API plus a web app.
-- Hybrid retrieval (vector + keyword), optional bge-reranker-base, Groq LLM with source citations
-- FastAPI backend (`/ask`, `/upload`, `/health`) and Streamlit UI
-- Retrieval evaluation on 18 questions: hybrid retrieval performed best, reranker did not help, chunk size 800 chosen
-- Deployed on Streamlit Community Cloud
+### 🧠 Production RAG Assistant
+Document Q&A with cited answers, built end-to-end as an API plus a web app.
+[Live demo](https://rag-assistant-q3dx7kpzgrp99uph5tjvwk.streamlit.app) | [Code](https://github.com/ajayforge/rag-assistant)
+
+- Hybrid retrieval (vector + BM25 with RRF), Groq LLM, page-level source citations
+- Says "I don't know" when the answer is not in the documents
+- Evaluated 4 retrieval methods on 18 questions: hybrid reached Hit@4 of 1.00
+- FastAPI backend (`/ask`, `/upload`, `/health`) + Streamlit UI, deployed on Streamlit Cloud
+
+**Stack:** Python, FastAPI, ChromaDB, Streamlit, Groq
 
 [🔴 Live Demo](https://rag-assistant-q3dx7kpzgrp99uph5tjvwk.streamlit.app) · [View Code](https://github.com/ajayforge/rag-assistant)
 
